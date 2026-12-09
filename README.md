@@ -4,10 +4,14 @@ MATLAB code for the paper:
 
 A. Karimi Pour, M. Ayati, M. R. Zakerzadeh. *Geometric terminal sliding-mode control for tracking in tethered rigid-body–point-mass systems.* 44th Benelux Meeting on Systems and Control, 2025.
 
-The system is a rigid body connected to a point mass by a cable. The controller is designed on the configuration manifold, so no angle parametrisation (and no singularity) is needed. <!-- confirm this sentence is true for your code -->
+The system is a rigid body connected to a point mass by a cable. The controller is designed on the configuration manifold, so no angle parametrisation (and no singularity) is needed.
 
 ## How to run
-Open MATLAB in this folder and run the main script. <!-- confirm: name of the main script -->
+1. Run `Parameters.m` (sets the initial state and the controller parameters).
+2. Open `RUN_Simulation.slx` in Simulink and press Run.
+3. Optional: `R_evolution.m` animates the rotation error on SO(3) (it reads `smc_results.mat`, saved from a simulation run).
+
+Videos of the results are in `videos.zip`.
 
 ## Author
 Atiyeh Karimi Pour, PhD in Dynamics and Control.
